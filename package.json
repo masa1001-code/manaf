@@ -1,0 +1,16 @@
+{
+  "name": "manaf-studio-portal",
+  "version": "1.0.0",
+  "description": "Portal Cloud & Google Drive + Google Sheets Reporting untuk MANAF Studio (Vercel Ready)",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
